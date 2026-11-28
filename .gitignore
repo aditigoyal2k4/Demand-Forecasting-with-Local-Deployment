@@ -1,0 +1,26 @@
+# Dataset and downloaded files
+data/
+*.zip
+
+# Kaggle credentials
+kaggle.json
+
+# Environment variables and secrets
+.env
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Generated CSV files in project root
+/baseline_predictions.csv
+/feature_importance.csv
+/lightgbm_predictions.csv
+
+# Logs
+*.log

@@ -1,0 +1,9 @@
+services:
+  sales-api:
+    build: .
+    container_name: store-sales-api
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_VERSION=${MODEL_VERSION:-model_v1}
+    restart: unless-stopped
