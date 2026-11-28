@@ -72,7 +72,7 @@ Docker is the recommended way to run the prediction API.
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/aditigoyal2k4/Demand-Forecasting-with-Local-Deployment.git
 cd salecode.ai
 ```
 
